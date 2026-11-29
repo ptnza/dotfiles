@@ -1,9 +1,9 @@
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Secure communications between a client and a DNS resolver
 brew "dnscrypt-proxy"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Modern, maintained replacement for ls
 brew "eza"
 # Simple, fast and user-friendly alternative to find
