@@ -2,8 +2,6 @@
 brew "bat"
 # Secure communications between a client and a DNS resolver
 brew "dnscrypt-proxy"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Modern, maintained replacement for ls
 brew "eza"
 # Simple, fast and user-friendly alternative to find
@@ -36,6 +34,8 @@ brew "nmap"
 brew "node"
 # Prompt theme engine for any shell
 brew "oh-my-posh"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Pinentry for GPG on Mac
 brew "pinentry-mac"
 # Execute binaries from Python packages in isolated environments
