@@ -102,6 +102,8 @@ cask "raycast"
 cask "slack"
 # Music streaming service
 cask "spotify"
+# Multimedia player
+cask "vlc"
 # Multiplayer code editor
 cask "zed"
 # Video communication and virtual meeting platform
